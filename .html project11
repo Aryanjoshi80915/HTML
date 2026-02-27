@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Resume Screening System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>AI Resume Screening System</h2>
+
+    <!-- Name -->
+    <label>Enter your name</label>
+    <input type="text" id="name" placeholder="Your name">
+
+    <!-- Email -->
+    <label>Email</label>
+    <input type="email" id="email" placeholder="Your email">
+
+    <!-- Phone -->
+    <label>Phone number</label>
+    <input type="tel" id="phone" placeholder="Your phone number">
+
+    <!-- Experience -->
+    <label>Year of Experience</label>
+    <input type="number" id="experience" placeholder="Enter years">
+
+    <!-- Role -->
+    <label>Apply for role</label>
+    <select id="role">
+        <option value="">-- Select Role --</option>
+        <option value="frontend">Frontend Developer</option>
+        <option value="backend">Backend Developer</option>
+    </select>
+
+    <!-- Skills -->
+    <label>Enter your skills (comma separated)</label>
+    <textarea id="skills" placeholder="Example: html, css, javascript"></textarea>
+
+    <!-- Button -->
+    <button onclick="analyzeResume()">Analyze Resume</button>
+
+    <!-- Progress Bar -->
+    <div class="progress">
+        <div id="progressBar"></div>
+    </div>
+
+    <!-- Result -->
+    <div id="result"></div>
+
+</div>
+
+<script src="main1.js"></script>
+
+</body>
+</html>
